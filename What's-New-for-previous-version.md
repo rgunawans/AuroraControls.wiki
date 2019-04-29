@@ -1,3 +1,14 @@
+Updated November 28, 2018
+Version 0.0.6
++ Bug fix
++ New Control, CheckedBox set color for Checked and unChecked state
++ New Demo Project for better understanding how to use
+
+Updated August 20, 2018
+Version 0.0.5
++ Bug fix
++ update default unfocused color to SystemColor.Controls
+
 Updated August 17, 2018 Version 0.0.3
 * Adding label timer control
 * Adding button component, changed color when mouse enter or leave the button
