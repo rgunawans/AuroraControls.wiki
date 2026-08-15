@@ -1,3 +1,15 @@
+### Version 1.0.0 (Major Update & Refactoring)
+* **SDK-Style Project:** Migrasi dari *legacy* `.csproj` ke format SDK-style modern.
+* **Multi-Targeting:** Sekarang mendukung penuh `.NET Framework 4.5`, `.NET Framework 4.7.2`, dan `.NET 8.0-windows` dalam satu *codebase*.
+* **Best Practices Refactoring:** 
+  * Enkapsulasi variabel menjadi *private* dan menggunakan *overrides* bawaan WinForms (`OnMouseEnter`, `OnLeave`, dll) untuk stabilitas event.
+  * Implementasi `[DefaultValue]` pada properti untuk mencegah pembengkakan kode di file `Form.Designer.cs`.
+* **Toolbox Icons:** Penambahan atribut `[ToolboxBitmap]` agar kontrol memiliki ikon yang proper di Visual Studio Toolbox.
+* **IntelliSense Ready:** Penambahan XML Documentation (`/// <summary>`) pada properti publik untuk memudahkan panduan *coding*.
+* **NuGet Ready:** Konfigurasi *packaging* bawaan, cukup jalankan `dotnet pack` untuk mem-build paket `.nupkg`.
+* **ATextBox Update:** Penghapusan logika *hardcoded* `warningLabel` yang berbahaya bagi arsitektur UI; diganti dengan eksposur properti standar yang siap divalidasi menggunakan `ErrorProvider`.
+
+
 Updated November 28, 2018
 Version 0.0.6
 + Bug fix
